@@ -21,7 +21,7 @@ const CONTENT = {
     // Parsed with new Date(). Keep this exact format.
     // Don't change this to test the birthday screen: add
     // ?preview=2026-10-01 to the end of the address instead.
-    targetDate: 'October 1, 2026 00:00:00',
+    targetDate: 'October 1, 2027 00:00:00',
 
     // Heading above the countdown clock.
     countdownHeading: "Time until Casandra's special day!",
